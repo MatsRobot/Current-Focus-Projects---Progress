@@ -11,7 +11,7 @@
     <td align="center" bgcolor="#f8f9fa">
       <div style="padding: 15px;">
         <h3>Mission Status</h3>
-        <img width="450" alt="Gemini_Generated_Image_v86lvsv86lvsv86l" src="https://github.com/user-attachments/assets/b97be2ff-ea97-429b-aa82-4668e3df16dc" />
+        <img width="450" alt="Gemini_Generated_Image_v86lvsv86lvsv86l" src="https://github.com/user-attachments/assets/d1a8c3a5-640d-49bc-937b-1d6d305b2608" />
         <br><br>
         <img src="https://img.shields.io/badge/PHASE_1-COMPLETE-238636?style=for-the-badge" alt="Phase 1 Complete" /> 
         <img src="https://img.shields.io/badge/PHASE_2-CURRENT-d4a017?style=for-the-badge" alt="Phase 2 Current" /> 
