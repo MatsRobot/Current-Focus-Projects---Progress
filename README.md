@@ -83,7 +83,7 @@ Detailed trajectory of the project based on the master technical documentation.
 | :--- | :--- | :--- |
 | 🟢 **COMPLETE** | UART/I2C/SPI Protocols | p.31 |
 | 🟢 **COMPLETE** | Open-Drain Architecture | p.33 |
-| 🟡 **CURRENT** | Lidar Build Parameters | p.38 |
+| 🟢 **CURRENT** | Lidar Build Parameters | p.38 |
 | 🟡 **CURRENT** | I2C Processor Handshaking | p.40 |
 
 ### 🏗️ Hardware Design & Physical Integration
